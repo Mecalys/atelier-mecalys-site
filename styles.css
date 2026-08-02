@@ -24,7 +24,7 @@ img { max-width: 100%; display: block; }
 .main-nav a:hover { color:var(--gold-light); }
 .phone-pill { background:linear-gradient(135deg,#a8621e,#d29342); padding:12px 18px; border-radius:9px; font-weight:700; white-space:nowrap; box-shadow:var(--shadow); }
 .menu-toggle { display:none; color:var(--text); background:none; border:0; font-size:1.8rem; }
-.hero { min-height: 760px; display:flex; align-items:center; position:relative; background-image:url('assets/hero-mecalys.png'); background-size:cover; background-position:center; overflow:hidden; }
+.hero { min-height: 760px; display:flex; align-items:center; position:relative; background-image:url('hero-mecalys.png'); background-size:cover; background-position:center; overflow:hidden; }
 .hero-overlay { position:absolute; inset:0; background:linear-gradient(90deg,rgba(2,10,16,.96) 0%,rgba(2,10,16,.76) 34%,rgba(2,10,16,.12) 68%,rgba(2,10,16,.18)); }
 .hero-content { position:relative; z-index:2; max-width:700px; padding:150px clamp(22px,7vw,110px) 80px; }
 .eyebrow { color:var(--gold-light); text-transform:uppercase; letter-spacing:.16em; font-weight:700; font-size:.78rem; }
